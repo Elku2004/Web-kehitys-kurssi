@@ -42,14 +42,3 @@ function visualizeData(data) {
     });
 
 }
-
-/*        </div>
-        Vaaditut tiedot: nimi, linkki lisätietoihin (url), keskikokoinen kuva (medium) ja tiivistelmä (summary).
-Näytä nimi <h2>-elementissä.
-Näytä linkki <a>-elementissä. Lisää linkkiin myös attribuutti target="_blank", jotta linkki avautuu uuteen välilehteen.
-Näytä keskikokoinen kuva elementillä <img src="" alt="">. Aseta keskikokoisen kuvan osoite src-attribuuttiin ja name-ominaisuuden arvo alt-attribuuttiin.
-Joillakin TV-sarjoilla ei ole kuvaa. Silloin image-ominaisuuden arvo on null, ja medium-ominaisuuden lukeminen aiheuttaa virheen. Voit korjata virheen käyttämällä image-ominaisuuden perässä ?.-operaattoria. Esimerkki: tvShow.show.image?.medium;. Tätä kutsutaan nimellä valinnainen ketjutus (optional chaining).
-Näytä tiivistelmä <div>-elementissä (ei <p>-elementissä). Tiivistelmä on nimittäin jo valmiiksi <p>-elementin sisällä, eikä HTML-koodi ole validia, jos <p>-elementti on toisen <p>-elementin sisällä.
-Kokoa kunkin sarjan elementit omaan <article>-elementtiinsä ja lisää <article>-elementit HTML-dokumenttiin.
-Lisää HTML-dokumenttiin <div id="results">-elementti, johon lisäät <article>-elementit.
-Tyhjennä vanhat tulokset komennolla innerHTML = '' ennen kuin lisäät uudet tulokset. */
