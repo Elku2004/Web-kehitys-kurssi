@@ -16,4 +16,4 @@
 
 # [Python Flask tehtävät](https://elku2004.github.io/Web-kehitys-kurssi/Moduulit/pythonFlask/index.html)
 
-# [Python Flask tehtävät](https://elku2004.github.io/Web-kehitys-kurssi/Moduulit/mod05/index.html)
+# [Moduuli 05 tehtävät](https://elku2004.github.io/Web-kehitys-kurssi/Moduulit/mod05/index.html)
